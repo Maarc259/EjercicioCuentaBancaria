@@ -6,9 +6,8 @@ public class libretonBasicoBBVA {
 
 
 
-//constructor NO vacio pq es un banco
-    public libretonBasicoBBVA (String nombreTitular){
-        this.titular = nombreTitular;
+    public libretonBasicoBBVA (String nombreTitular){ //constructor donde solo pide el nombre del titular
+        this.titular = nombreTitular;                   //e inicia una cuenta con ceros
         this.saldo = 0.0;
 
 
