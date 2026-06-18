@@ -4,11 +4,11 @@ public class Main {
 
 
         System.out.println("//////");
-        miCUenta.depositar(500);
+        miCUenta.depositar();
 
         System.out.println("------");
 
-        miCUenta.retirar(200);
+        miCUenta.retirar();
 
         System.out.println("+++++++++++++");
         miCUenta.consultarSaldo();

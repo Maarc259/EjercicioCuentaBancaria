@@ -1,8 +1,13 @@
+import java.util.Scanner;
+
 public class libretonBasicoBBVA {
 
     //atributos
     private String titular;
     private double saldo;
+
+    Scanner sc = new Scanner(System.in);
+
 
 
 
@@ -16,10 +21,14 @@ public class libretonBasicoBBVA {
 
 //metodos
     //metodo para depositar
-    public void depositar (double cantidad){
+    public void depositar (){
+        double cantidad;
+        System.out.println("ingrese la cantidad a depositar");
+        cantidad =  sc.nextDouble();
+
         if (cantidad > 0){
             this.saldo += cantidad;
-            System.out.println("se ha depositado la cantidad de " + cantidad + "exitosamente");
+            System.out.println("se ha depositado la cantidad de " + cantidad + " exitosamente");
         } else if (cantidad > 99000) {
             System.out.println("Error: se ha excedido el limite a depositar en el cajero. \n Acuda a ventanilla");
 
@@ -29,7 +38,11 @@ public class libretonBasicoBBVA {
     }
 
     //metodo para retirar
-    public void retirar (double cantidad){
+    public void retirar (){
+        double cantidad;
+        System.out.println("ingrese la cantidad a retirar");
+        cantidad =  sc.nextDouble();
+
         if (cantidad > 0) { //un if para que la cantidad a retirar sea mayor que el saldo
             if (cantidad <= this.saldo) { //otro if para que la cantidad a retirar sea menor que el saldo o igual
                 this.saldo -= cantidad;
